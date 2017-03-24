@@ -25,3 +25,35 @@ console.log(formatDate("12/31/2014"));
 
 // 100% date answer, two digit month and date, and 4 digit year in correct order
 
+
+// Implement a function that would show alert with order when click is initiated on anchor <a> links. Also adding more links should work.
+<html>
+    <head>
+        
+       
+    </head>
+    <body>
+        In my life, I used the following web search engines:<br/>
+  <a href="//www.yahoo.com">Yahoo!</a><br/>
+  <a href="//www.altavista.com">AltaVista</a><br/>
+  <a href="//www.google.com">Google</a><br/>
+  <a href="//www.google.com">Google</a><br/>
+    
+     <script>
+(function(){
+ 
+  var as = document.getElementsByTagName('a');
+  for (var i = 0; i < as.length; i++) {
+    (function(){
+      var k=i;
+      as[k].onclick = function(e) {
+      alert(k);
+      return false;
+    }
+      })();
+      
+      
+  }
+}
+
+// The above does the trick but somehow it can't satisfy the testing engine which looks for sample case and case of four links.
